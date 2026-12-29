@@ -1,4 +1,4 @@
-FROM debian:bookworm-20261123-slim AS base
+FROM debian:bookworm-20261218-slim AS base
 
 
 FROM base AS source
